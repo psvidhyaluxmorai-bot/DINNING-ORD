@@ -1,0 +1,9 @@
+.ud-backdrop { position: fixed; inset: 0; background: rgba(20, 16, 10, 0.45); display: grid; place-items: center; z-index: 1000; padding: 16px; }
+.ud-card { background: #fff; color: #1d1a16; border-radius: 16px; width: min(440px, 100%); padding: 20px 22px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25); }
+.ud-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.ud-head h3 { margin: 0; font-size: 18px; }
+.ud-close { border: 0; background: none; font-size: 24px; line-height: 1; cursor: pointer; color: #6b6255; }
+.ud-list { margin: 0; display: grid; gap: 10px; }
+.ud-list > div { display: grid; grid-template-columns: 140px 1fr; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid #eee6da; }
+.ud-list dt { color: #7a6f60; font-size: 13px; }
+.ud-list dd { margin: 0; font-weight: 600; word-break: break-word; }

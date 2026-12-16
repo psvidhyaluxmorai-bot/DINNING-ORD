@@ -1,0 +1,119 @@
+@import "./DashboardLayout.css";
+
+.kitchen-dashboard-layout {
+  min-height: 100vh;
+}
+
+/* The Modal component portals to document.body, so scope by page presence */
+body:has(.kitchen-dashboard-layout) .modal-back {
+  background: rgba(27, 33, 64, 0.45);
+  backdrop-filter: blur(4px);
+}
+
+body:has(.kitchen-dashboard-layout) .modal {
+  width: min(560px, 100%);
+  max-height: 92vh;
+  overflow: auto;
+  padding: 22px;
+  border: 1px solid #e8ded2;
+  border-radius: 20px;
+  background: #fffdfa;
+  box-shadow: 0 30px 80px rgba(27, 33, 64, 0.35);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+body:has(.kitchen-dashboard-layout) .modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 0 16px;
+}
+
+body:has(.kitchen-dashboard-layout) .modal-head h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: #2d2118;
+}
+
+body:has(.kitchen-dashboard-layout) .modal-head p {
+  margin: 4px 0 0;
+  color: #8d7b6a;
+  font-size: 12.5px;
+}
+
+body:has(.kitchen-dashboard-layout) .modal-x {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  border: 1px solid #ece5dc;
+  border-radius: 50%;
+  background: #f7f1e8;
+  color: #8b7b67;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .field {
+  display: block;
+  margin: 4px 0 0;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .field label {
+  display: block;
+  margin-bottom: 7px;
+  color: #554639;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .field input,
+body:has(.kitchen-dashboard-layout) .modal .field textarea,
+body:has(.kitchen-dashboard-layout) .modal .field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #e7dfd5;
+  border-radius: 11px;
+  outline: 0;
+  background: #fdfcfb;
+  color: #4d3b2d;
+  font: inherit;
+  font-size: 13.5px;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .field input:focus,
+body:has(.kitchen-dashboard-layout) .modal .field textarea:focus,
+body:has(.kitchen-dashboard-layout) .modal .field select:focus {
+  border-color: #b89573;
+  box-shadow: 0 0 0 3px rgba(184, 149, 115, 0.12);
+}
+
+body:has(.kitchen-dashboard-layout) .modal-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #eee7df;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .btn {
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid #e0d5c6;
+  border-radius: 11px;
+  background: #fff;
+  color: #4d3b2d;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+body:has(.kitchen-dashboard-layout) .modal .btn.danger {
+  border-color: transparent;
+  background: #c0392b;
+  color: #fff;
+}

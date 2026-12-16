@@ -1,0 +1,355 @@
+
+/* =====================================
+   ACCOUNT PROFILE - NORMAL ALIGNMENT
+===================================== */
+
+.account-page {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 24px 28px;
+  box-sizing: border-box;
+  color: #29231f;
+  background: #f8f7f5;
+  font-family: inherit;
+}
+
+/* Back button */
+.account-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #8b5e3c;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-back:hover {
+  color: #68452e;
+}
+
+/* Page heading */
+.account-page-head {
+  margin-bottom: 22px;
+}
+
+.account-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #987252;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.account-page-head h1 {
+  margin: 0;
+  color: #29231f;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.account-page-head p {
+  margin: 6px 0 0;
+  color: #817970;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Profile hero */
+.account-hero {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 112px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid #eee7e0;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.account-hero-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #8b5e3c;
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.account-hero-avatar[data-role="owner"] {
+  background: #765035;
+}
+
+.account-hero-avatar[data-role="manager"] {
+  background: #8b5e3c;
+}
+
+.account-hero-avatar[data-role="waiter"] {
+  background: #a06d48;
+}
+
+.account-hero-avatar[data-role="kitchen"] {
+  background: #936044;
+}
+
+.account-hero-avatar[data-role="cashier"] {
+  background: #795b43;
+}
+
+.account-hero-avatar[data-role="admin"] {
+  background: #70513a;
+}
+
+.account-hero-copy {
+  min-width: 0;
+}
+
+.account-hero-copy > span {
+  display: block;
+  margin-bottom: 5px;
+  color: #987252;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.account-hero-copy h2 {
+  margin: 0;
+  color: #29231f;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.account-hero-copy p {
+  margin: 4px 0 0;
+  color: #888078;
+  font-size: 12px;
+}
+
+/* Main grid */
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+  width: 100%;
+}
+
+/* Cards */
+.account-card {
+  min-width: 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #eee7e0;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* Card heading */
+.account-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0ece8;
+}
+
+.account-card-head > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  background: #f6eee8;
+  color: #8b5e3c;
+}
+
+.account-card-head h2 {
+  margin: 0;
+  color: #302820;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.account-card-head p {
+  margin: 4px 0 0;
+  color: #90877f;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Personal details */
+.account-detail-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 3px 0 0;
+}
+
+.account-detail-list > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f1eeeb;
+}
+
+.account-detail-list > div:last-child {
+  padding-bottom: 5px;
+  border-bottom: none;
+}
+
+.account-detail-list dt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #817970;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-detail-list dt svg {
+  flex-shrink: 0;
+  color: #987252;
+}
+
+.account-detail-list dd {
+  margin: 0 0 0 24px;
+  color: #302820;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Workspace access */
+.account-access-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+  padding: 20px 0 5px;
+  list-style: none;
+}
+
+.account-access-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #51483f;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.account-access-list li svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #8b5e3c;
+}
+
+.account-note {
+  margin-top: 8px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .account-page {
+    padding: 22px 20px;
+  }
+
+  .account-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .account-page {
+    padding: 16px 14px 24px;
+  }
+
+  .account-page-head h1 {
+    font-size: 23px;
+  }
+
+  .account-hero {
+    min-height: 95px;
+    padding: 15px;
+    gap: 13px;
+  }
+
+  .account-hero-avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 18px;
+  }
+
+  .account-hero-copy h2 {
+    font-size: 17px;
+  }
+
+  .account-card {
+    padding: 17px 15px;
+  }
+
+  .account-card-head h2 {
+    font-size: 14px;
+  }
+
+  .account-access-list li {
+    font-size: 12px;
+  }
+}
+/* Profile Avatar - Match Topbar Dropdown Avatar */
+.account-hero-avatar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 60px !important;
+  height: 60px !important;
+  min-width: 60px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  border-radius: 50% !important;
+  background: #dcfce7 !important;
+  color: #15803d !important;
+
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.account-hero-avatar svg {
+  display: block;
+  margin: auto;
+  color: #15803d !important;
+}
