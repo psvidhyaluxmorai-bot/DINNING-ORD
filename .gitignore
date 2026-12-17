@@ -33,3 +33,6 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Private local database backup
+/my_project_db_backup.sql

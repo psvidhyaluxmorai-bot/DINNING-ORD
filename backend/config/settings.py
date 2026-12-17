@@ -155,22 +155,25 @@ try:
 except ImportError:
     pass
 
+
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
-        "NAME": os.environ.get("DB_NAME") or "restaurant_db",
-        "USER": os.environ.get("DB_USER") or "root",
-        "PASSWORD": os.environ.get("DB_PASSWORD") or "Senalux@2024",
-        "HOST": os.environ.get("DB_HOST") or "127.0.0.1",
-        "PORT": os.environ.get("DB_PORT") or "3306",
+        "NAME": os.environ["DB_NAME"],
+        "USER": os.environ["DB_USER"],
+        "PASSWORD": os.environ["DB_PASSWORD"],
+        "HOST": os.environ["DB_HOST"],
+        "PORT": os.environ["DB_PORT"],
         "OPTIONS": {
             "charset": "utf8mb4",
             "connect_timeout": 10,
+            "ssl": {},
         },
         "CONN_MAX_AGE": 60,
         "ATOMIC_REQUESTS": False,
     }
 }
+
 
 # Friendly startup hint when the database is missing or the password is wrong.
 if not os.path.exists(BASE_DIR / '.env') and not os.environ.get('DB_NAME'):
